@@ -94,7 +94,7 @@ public class ScheduleManager : SingleTons<ScheduleManager>
     }
     private bool CanRefreshTickTime(SchetuleTime time)
     {
-        if(time.Year > 0 || time.Month > 0 || time.Day > 0 || time.Minute >= 30)
+        if(time.Year > 0 || time.Month > 0 || time.Day > 0 || time.Hour > 0 ||time.Minute >= 30)
         {
             return true;
         }
