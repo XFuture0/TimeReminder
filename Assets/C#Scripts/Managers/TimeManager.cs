@@ -6,7 +6,7 @@ public class TimeManager : SingleTons<TimeManager>
 {
     private void Update()
     {
-        CanRefresh();
+       CanRefresh();
     }
     public bool CanRefresh()
     {
